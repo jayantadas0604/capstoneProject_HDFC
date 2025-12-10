@@ -99,6 +99,3 @@ This makes the simulation feel real and banking-grade.
 
 No external libraries or backend services.
 
----
-
-## 🗂️ Project Structure
