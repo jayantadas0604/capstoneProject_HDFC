@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trusted Notifications — Prototype</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="brand">
+        <div class="brand-mark">TN</div>
+        <div class="brand-text">
+          <div class="bank-name">Trusted Notifications</div>
+          <div class="bank-sub">Prototype — Reliable • Safe • Timely</div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="resetBtn" class="btn small">Reset</button>
+      </div>
+    </header>
+
+    <main class="two-panel">
+
+      <!-- LEFT PANEL -->
+      <section class="left">
+        <div class="panel events">
+          <h3>Events</h3>
+          <div class="buttons-col">
+            <button class="btn event-btn" data-event="otp">Send OTP</button>
+            <button class="btn event-btn" data-event="debit">Transaction Alert</button>
+            <button class="btn event-btn" data-event="pwd">Password Changed</button>
+            <button class="btn event-btn" data-event="suspicious">Suspicious Login</button>
+            <button class="btn event-btn" data-event="fraud">Fraud Awareness Alert</button>
+          </div>
+        </div>
+
+        <div class="panel logic">
+          <div class="panel-header">
+            <h3>System Log</h3>
+            <div class="panel-header-actions">
+              <button id="statsBtn" class="btn small">Statistics</button>
+            </div>
+          </div>
+          <div id="systemLog" class="log"></div>
+          <div class="stats">
+            <div>Last run: <span id="lastRun">—</span></div>
+            <div>Total events: <span id="totalEvents">0</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT PANEL -->
+      <section class="right">
+
+        <div class="panel inbox">
+          <h3>User Inbox</h3>
+
+          <div class="tab-buttons">
+            <button class="tab-btn active" data-tab="sms">SMS</button>
+            <button class="tab-btn" data-tab="push">Push</button>
+            <button class="tab-btn" data-tab="email">Email</button>
+            <button class="tab-btn" data-tab="inapp">In-App</button>
+          </div>
+
+          <div class="tab-content">
+            <div id="smsTab" class="tab-panel active"></div>
+            <div id="pushTab" class="tab-panel"></div>
+            <div id="emailTab" class="tab-panel"></div>
+            <div id="inappTab" class="tab-panel"></div>
+          </div>
+        </div>
+
+        <div class="panel history">
+          <h3>Notification History</h3>
+          <div id="history" class="history-list"></div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <footer>
+      <small>Trusted Notification prototype • Multi-channel simulation</small>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
